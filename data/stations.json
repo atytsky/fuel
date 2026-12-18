@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:20:31+00:00",
+  "generatedAt": "2026-12-18T11:53:52+00:00",
   "regionId": 2612765,
   "city": null,
   "fuel": {
@@ -11,61 +11,43 @@
   "errors": 0,
   "changes": [
     {
-      "id": 2239,
-      "number": "130",
+      "id": 2251,
+      "number": "136",
       "city": "Екатеринбург",
-      "address": "Восточная, 7В",
+      "address": "Сибирский тракт дублер ( 5- й км )",
       "from": "available",
-      "to": "absent",
-      "delivery": "no"
-    },
-    {
-      "id": 2434,
-      "number": "18",
-      "city": "Екатеринбург",
-      "address": "Космонавтов, 1Б",
-      "from": "in_transit",
-      "to": "available",
-      "delivery": "soon"
-    },
-    {
-      "id": 420,
-      "number": "146",
-      "city": "Екатеринбург",
-      "address": "Патриса Лумумбы, 4В",
-      "from": "in_transit",
-      "to": "absent",
-      "delivery": "no"
-    },
-    {
-      "id": 356,
-      "number": "73",
-      "city": "Екатеринбург",
-      "address": "Серовский тракт (15 км, справа)",
-      "from": "in_transit",
-      "to": "available",
-      "delivery": "yes"
-    },
-    {
-      "id": 312,
-      "number": "8",
-      "city": "Первоуральск",
-      "address": "Московское (9-й км)",
-      "from": "absent",
       "to": "in_transit",
       "delivery": "yes"
     },
     {
-      "id": 2259,
-      "number": "79",
-      "city": "Шурала",
-      "address": "Р352 (82 км)",
+      "id": 2045,
+      "number": "149",
+      "city": "Екатеринбург",
+      "address": "Челябинский тракт (слева, 18-й км)",
       "from": "in_transit",
       "to": "available",
       "delivery": "no"
+    },
+    {
+      "id": 410,
+      "number": "59",
+      "city": "Ирбит",
+      "address": "Советская",
+      "from": "absent",
+      "to": "available",
+      "delivery": "yes"
+    },
+    {
+      "id": 362,
+      "number": "81",
+      "city": "Нижний Тагил",
+      "address": "Фестивальная, 78",
+      "from": "available",
+      "to": "absent",
+      "delivery": "no"
     }
   ],
-  "previousAt": "2026-12-18T10:47:05+00:00",
+  "previousAt": "2026-12-18T11:20:31+00:00",
   "stations": [
     {
       "id": 2565,
@@ -87,7 +69,7 @@
         "priceSince": "2026-12-17T19:02:10.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -97,7 +79,7 @@
           "price": 71.19,
           "priceSince": "2026-12-17T19:02:10.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -106,7 +88,7 @@
           "price": 66.99,
           "priceSince": "2026-12-17T19:02:10.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -115,7 +97,7 @@
           "price": 73.69,
           "priceSince": "2026-12-17T19:02:10.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -124,7 +106,7 @@
           "price": 83.51,
           "priceSince": "2026-12-17T19:02:10.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -160,7 +142,7 @@
           "price": 68.87,
           "priceSince": "2026-12-17T19:00:33.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -169,17 +151,17 @@
           "price": 73.52,
           "priceSince": "2026-12-17T19:00:33.000000Z",
           "status": "available",
-          "since": "14:09",
-          "delivery": "no"
+          "since": "14:42",
+          "delivery": "yes"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.19,
           "priceSince": "2026-12-17T19:00:33.000000Z",
-          "status": "absent",
-          "since": "14:09",
-          "delivery": "no"
+          "status": "in_transit",
+          "since": "14:42",
+          "delivery": "yes"
         }
       ],
       "error": null
@@ -204,7 +186,7 @@
         "priceSince": "2026-12-17T19:00:41.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "yes"
       },
       "allFuels": [
@@ -214,7 +196,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -223,7 +205,7 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:00:41.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -232,7 +214,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:00:41.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -241,7 +223,7 @@
           "price": 74.45,
           "priceSince": "2026-12-17T19:00:41.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -250,7 +232,7 @@
           "price": 83.99,
           "priceSince": "2026-12-17T19:00:41.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -276,7 +258,7 @@
         "priceSince": "2026-12-17T19:01:09.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -286,7 +268,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:01:09.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -295,7 +277,7 @@
           "price": 69.18,
           "priceSince": "2026-12-17T19:01:09.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -304,7 +286,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:01:09.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -313,7 +295,7 @@
           "price": 84.32,
           "priceSince": "2026-12-17T19:01:09.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -339,7 +321,7 @@
         "priceSince": "2026-12-17T19:02:48.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:42",
         "delivery": "yes"
       },
       "allFuels": [
@@ -349,7 +331,7 @@
           "price": 72.76,
           "priceSince": "2026-12-17T19:02:48.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -358,7 +340,7 @@
           "price": 67.92,
           "priceSince": "2026-12-17T19:02:48.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -367,7 +349,7 @@
           "price": 75.26,
           "priceSince": "2026-12-17T19:02:48.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -376,7 +358,7 @@
           "price": 84.19,
           "priceSince": "2026-12-17T19:02:48.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -402,7 +384,7 @@
         "priceSince": "2026-12-17T19:03:33.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -412,7 +394,7 @@
           "price": 67.92,
           "priceSince": "2026-12-17T19:03:33.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -421,7 +403,7 @@
           "price": 72.76,
           "priceSince": "2026-12-17T19:03:33.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -430,7 +412,7 @@
           "price": 39.09,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -439,7 +421,7 @@
           "price": 75.26,
           "priceSince": "2026-12-17T19:03:33.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -448,7 +430,7 @@
           "price": 84.19,
           "priceSince": "2026-12-17T19:03:33.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -474,7 +456,7 @@
         "priceSince": "2026-12-17T19:02:44.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -484,7 +466,7 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:02:44.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -493,7 +475,7 @@
           "price": 68.12,
           "priceSince": "2026-12-17T19:02:44.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -502,7 +484,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -511,7 +493,7 @@
           "price": 74.45,
           "priceSince": "2026-12-17T19:02:44.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -520,7 +502,7 @@
           "price": 83.99,
           "priceSince": "2026-12-17T20:44:33.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -546,7 +528,7 @@
         "priceSince": "2026-12-17T19:01:52.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -556,7 +538,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -565,7 +547,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -574,7 +556,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -583,7 +565,7 @@
           "price": 84.08,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -635,7 +617,7 @@
         "priceSince": "2026-12-17T19:01:37.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -645,7 +627,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -654,7 +636,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -663,7 +645,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -672,7 +654,7 @@
           "price": 83.75,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:43",
           "delivery": "no"
         }
       ],
@@ -698,7 +680,7 @@
         "priceSince": "2026-12-17T19:02:38.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -708,7 +690,7 @@
           "price": 73.27,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "in_transit",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -717,7 +699,7 @@
           "price": 68.43,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -726,7 +708,7 @@
           "price": 41.72,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -735,7 +717,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -744,7 +726,7 @@
           "price": 75.77,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -753,7 +735,7 @@
           "price": 84.44,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "in_transit",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -779,7 +761,7 @@
         "priceSince": "2026-12-18T07:09:47.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -789,7 +771,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -798,7 +780,7 @@
           "price": 68.38,
           "priceSince": "2026-12-18T07:09:47.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -807,7 +789,7 @@
           "price": 73.19,
           "priceSince": "2026-12-18T07:09:47.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -816,16 +798,16 @@
           "price": 75.69,
           "priceSince": "2026-12-18T07:09:47.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.49,
-          "priceSince": "2026-12-18T10:37:49.000000Z",
+          "priceSince": "2026-12-18T11:42:19.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -851,7 +833,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -861,7 +843,7 @@
           "price": 72.33,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -870,7 +852,7 @@
           "price": 67.82,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -879,7 +861,7 @@
           "price": 74.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -888,7 +870,7 @@
           "price": 83.69,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -940,7 +922,7 @@
         "priceSince": "2026-12-17T19:02:26.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -950,7 +932,7 @@
           "price": 73.27,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -959,7 +941,7 @@
           "price": 68.75,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -968,7 +950,7 @@
           "price": 75.77,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -994,8 +976,8 @@
         "priceSince": "2026-12-17T19:01:45.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:10",
-        "delivery": "yes"
+        "since": "14:44",
+        "delivery": "soon"
       },
       "allFuels": [
         {
@@ -1004,8 +986,8 @@
           "price": 72.46,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "available",
-          "since": "14:10",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 62,
@@ -1013,8 +995,8 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "available",
-          "since": "14:10",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 421,
@@ -1022,8 +1004,8 @@
           "price": 74.96,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "available",
-          "since": "14:10",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 374,
@@ -1031,7 +1013,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1057,7 +1039,7 @@
         "priceSince": "2026-12-17T19:02:29.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:45",
         "delivery": "no"
       },
       "allFuels": [
@@ -1067,8 +1049,8 @@
           "price": 72.46,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:09",
-          "delivery": "yes"
+          "since": "14:42",
+          "delivery": "no"
         },
         {
           "id": 62,
@@ -1076,8 +1058,8 @@
           "price": 69.18,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:09",
-          "delivery": "yes"
+          "since": "14:42",
+          "delivery": "no"
         },
         {
           "id": 421,
@@ -1085,7 +1067,7 @@
           "price": 74.96,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -1094,7 +1076,7 @@
           "price": 84.44,
           "priceSince": "2026-12-18T05:06:39.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -1130,7 +1112,7 @@
           "price": 71.58,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -1139,7 +1121,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -1148,7 +1130,7 @@
           "price": 82.75,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -1174,7 +1156,7 @@
         "priceSince": "2026-12-17T19:03:51.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1184,7 +1166,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1193,7 +1175,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1202,7 +1184,7 @@
           "price": 71.58,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1211,7 +1193,7 @@
           "price": 74.08,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1220,7 +1202,7 @@
           "price": 82.75,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1246,7 +1228,7 @@
         "priceSince": "2026-12-17T19:03:42.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1256,7 +1238,7 @@
           "price": 71.58,
           "priceSince": "2026-12-17T19:03:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1265,7 +1247,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:03:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1274,7 +1256,7 @@
           "price": 74.08,
           "priceSince": "2026-12-17T19:03:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1282,8 +1264,8 @@
           "shortTitle": "ДТз",
           "price": 82.75,
           "priceSince": "2026-12-18T05:10:33.000000Z",
-          "status": "available",
-          "since": "14:14",
+          "status": "absent",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1309,7 +1291,7 @@
         "priceSince": "2026-12-17T19:01:05.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:10",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1319,7 +1301,7 @@
           "price": 72.63,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1328,7 +1310,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1337,7 +1319,7 @@
           "price": 75.13,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1346,7 +1328,7 @@
           "price": 84.25,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1372,7 +1354,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1382,8 +1364,8 @@
           "price": 71.32,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "soon"
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 62,
@@ -1391,8 +1373,8 @@
           "price": 66.99,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "soon"
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 421,
@@ -1400,7 +1382,7 @@
           "price": 73.82,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1408,9 +1390,9 @@
           "shortTitle": "ДТз",
           "price": 82.75,
           "priceSince": "2026-12-18T09:00:13.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
-          "delivery": "soon"
+          "status": "absent",
+          "since": "14:44",
+          "delivery": "no"
         }
       ],
       "error": null
@@ -1499,7 +1481,7 @@
           "price": 70.5,
           "priceSince": "2026-12-17T19:00:11.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -1508,7 +1490,7 @@
           "price": 74.22,
           "priceSince": "2026-12-17T19:00:11.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -1517,7 +1499,7 @@
           "price": 86.15,
           "priceSince": "2026-12-17T19:00:11.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -1543,7 +1525,7 @@
         "priceSince": "2026-12-17T19:02:21.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "yes"
       },
       "allFuels": [
@@ -1553,7 +1535,7 @@
           "price": 73.9,
           "priceSince": "2026-12-17T19:02:21.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -1562,7 +1544,7 @@
           "price": 69.01,
           "priceSince": "2026-12-17T19:02:21.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -1571,7 +1553,7 @@
           "price": 76.4,
           "priceSince": "2026-12-17T19:02:21.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -1580,7 +1562,7 @@
           "price": 86.03,
           "priceSince": "2026-12-17T19:02:21.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         }
       ],
@@ -1606,7 +1588,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1615,8 +1597,8 @@
           "shortTitle": "95",
           "price": 72.27,
           "priceSince": "2026-12-18T09:00:13.000000Z",
-          "status": "available",
-          "since": "14:08",
+          "status": "in_transit",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -1625,7 +1607,7 @@
           "price": 67.69,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1634,7 +1616,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1643,7 +1625,7 @@
           "price": 74.77,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1651,8 +1633,8 @@
           "shortTitle": "ДТз",
           "price": 83.44,
           "priceSince": "2026-12-18T09:00:13.000000Z",
-          "status": "available",
-          "since": "14:09",
+          "status": "absent",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1678,7 +1660,7 @@
         "priceSince": "2026-12-18T06:19:22.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1688,7 +1670,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1697,7 +1679,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:03:29.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1706,7 +1688,7 @@
           "price": 72.33,
           "priceSince": "2026-12-18T06:19:50.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1715,7 +1697,7 @@
           "price": 74.83,
           "priceSince": "2026-12-18T06:19:22.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1724,7 +1706,7 @@
           "price": 84.62,
           "priceSince": "2026-12-17T19:03:29.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1750,7 +1732,7 @@
         "priceSince": "2026-12-17T23:48:34.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -1760,7 +1742,7 @@
           "price": 72.96,
           "priceSince": "2026-12-17T19:01:39.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1769,7 +1751,7 @@
           "price": 68.87,
           "priceSince": "2026-12-17T19:01:39.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -1778,7 +1760,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1787,7 +1769,7 @@
           "price": 75.46,
           "priceSince": "2026-12-17T23:48:34.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -1796,7 +1778,7 @@
           "price": 84.88,
           "priceSince": "2026-12-17T19:01:39.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1822,7 +1804,7 @@
         "priceSince": "2026-12-17T19:00:27.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1832,7 +1814,7 @@
           "price": 72.76,
           "priceSince": "2026-12-17T19:00:27.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1841,7 +1823,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:00:27.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1850,7 +1832,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T19:00:27.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1859,7 +1841,7 @@
           "price": 75.26,
           "priceSince": "2026-12-17T19:00:27.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1868,7 +1850,7 @@
           "price": 84.25,
           "priceSince": "2026-12-17T19:00:27.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -1946,7 +1928,7 @@
         "priceSince": "2026-12-17T19:39:34.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -1956,7 +1938,7 @@
           "price": 67.92,
           "priceSince": "2026-12-17T19:42:08.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -1965,7 +1947,7 @@
           "price": 75.19,
           "priceSince": "2026-12-17T19:39:34.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2000,7 +1982,7 @@
         "priceSince": "2026-12-17T19:03:58.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2010,7 +1992,7 @@
           "price": 67.92,
           "priceSince": "2026-12-17T19:03:58.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2019,7 +2001,7 @@
           "price": 75.19,
           "priceSince": "2026-12-17T19:03:58.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2028,7 +2010,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2037,7 +2019,7 @@
           "price": 84.96,
           "priceSince": "2026-12-17T19:03:58.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2063,7 +2045,7 @@
         "priceSince": "2026-12-17T19:02:17.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2073,7 +2055,7 @@
           "price": 71.88,
           "priceSince": "2026-12-17T19:02:17.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2082,7 +2064,7 @@
           "price": 67.48,
           "priceSince": "2026-12-17T19:02:17.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2091,7 +2073,7 @@
           "price": 74.38,
           "priceSince": "2026-12-17T19:02:17.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2117,7 +2099,7 @@
         "priceSince": "2026-12-17T22:39:17.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2127,7 +2109,7 @@
           "price": 68.68,
           "priceSince": "2026-12-17T19:03:35.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2136,7 +2118,7 @@
           "price": 72.76,
           "priceSince": "2026-12-17T19:03:35.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2145,7 +2127,7 @@
           "price": 75.26,
           "priceSince": "2026-12-17T22:39:17.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2154,7 +2136,7 @@
           "price": 87.53,
           "priceSince": "2026-12-17T19:03:35.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2180,7 +2162,7 @@
         "priceSince": "2026-12-17T19:03:05.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2190,7 +2172,7 @@
           "price": 72.01,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2199,7 +2181,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2208,7 +2190,7 @@
           "price": 74.51,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2217,7 +2199,7 @@
           "price": 86.74,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2243,7 +2225,7 @@
         "priceSince": "2026-12-17T19:02:12.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2253,7 +2235,7 @@
           "price": 72.49,
           "priceSince": "2026-12-17T19:02:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2262,7 +2244,7 @@
           "price": 67.52,
           "priceSince": "2026-12-17T19:02:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2271,7 +2253,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T05:03:17.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2280,7 +2262,7 @@
           "price": 74.99,
           "priceSince": "2026-12-17T19:02:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2289,7 +2271,7 @@
           "price": 83.51,
           "priceSince": "2026-12-18T09:56:47.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2315,7 +2297,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2325,7 +2307,7 @@
           "price": 68.43,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2334,7 +2316,7 @@
           "price": 72.82,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2343,7 +2325,7 @@
           "price": 75.32,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2369,7 +2351,7 @@
         "priceSince": "2026-12-17T19:01:36.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "soon"
       },
       "allFuels": [
@@ -2379,7 +2361,7 @@
           "price": 72.96,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2388,7 +2370,7 @@
           "price": 68.43,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2397,7 +2379,7 @@
           "price": 75.46,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "soon"
         },
         {
@@ -2406,7 +2388,7 @@
           "price": 84.83,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2432,7 +2414,7 @@
         "priceSince": "2026-12-17T19:08:56.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2442,7 +2424,7 @@
           "price": 72.52,
           "priceSince": "2026-12-17T19:09:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2451,7 +2433,7 @@
           "price": 68.24,
           "priceSince": "2026-12-17T19:08:37.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2460,7 +2442,7 @@
           "price": 99.9,
           "priceSince": "2026-12-17T19:09:31.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2469,7 +2451,7 @@
           "price": 75.02,
           "priceSince": "2026-12-17T19:08:56.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2478,7 +2460,7 @@
           "price": 83.88,
           "priceSince": "2026-12-18T04:48:15.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2504,7 +2486,7 @@
         "priceSince": "2026-12-17T19:04:02.000000Z",
         "status": "in_transit",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -2514,16 +2496,16 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:04:02.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
           "id": 62,
           "shortTitle": "92",
           "price": 67.92,
-          "priceSince": "2026-12-17T19:04:02.000000Z",
+          "priceSince": "2026-12-18T11:20:39.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2531,8 +2513,8 @@
           "shortTitle": "G-100",
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
-          "status": "available",
-          "since": "14:08",
+          "status": "absent",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2541,7 +2523,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:04:02.000000Z",
           "status": "in_transit",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2550,7 +2532,7 @@
           "price": 84.25,
           "priceSince": "2026-12-18T05:26:10.000000Z",
           "status": "in_transit",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -2576,7 +2558,7 @@
         "priceSince": "2026-12-17T19:03:05.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2586,7 +2568,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2595,7 +2577,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2604,7 +2586,7 @@
           "price": 67.55,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2613,7 +2595,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2622,7 +2604,7 @@
           "price": 84.51,
           "priceSince": "2026-12-17T19:03:05.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2648,7 +2630,7 @@
         "priceSince": "2026-12-17T19:01:36.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -2658,7 +2640,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T05:53:20.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2667,7 +2649,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2676,7 +2658,7 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2685,7 +2667,7 @@
           "price": 74.45,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2694,7 +2676,7 @@
           "price": 83.99,
           "priceSince": "2026-12-18T07:29:39.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -2730,7 +2712,7 @@
           "price": 72.01,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2739,7 +2721,7 @@
           "price": 68.05,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2748,7 +2730,7 @@
           "price": 85.19,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2774,7 +2756,7 @@
         "priceSince": "2026-12-18T04:48:37.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:10",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -2783,8 +2765,8 @@
           "shortTitle": "95",
           "price": 72.19,
           "priceSince": "2026-12-18T04:48:06.000000Z",
-          "status": "available",
-          "since": "14:09",
+          "status": "in_transit",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2793,7 +2775,7 @@
           "price": 66.85,
           "priceSince": "2026-12-17T19:03:38.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -2802,7 +2784,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2811,7 +2793,7 @@
           "price": 74.69,
           "priceSince": "2026-12-18T04:48:37.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -2820,7 +2802,7 @@
           "price": 83.75,
           "priceSince": "2026-12-17T19:03:38.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -2846,8 +2828,8 @@
         "priceSince": "2026-12-18T10:44:39.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
-        "delivery": "soon"
+        "since": "14:44",
+        "delivery": "no"
       },
       "allFuels": [
         {
@@ -2856,8 +2838,8 @@
           "price": 72.52,
           "priceSince": "2026-12-18T10:44:58.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "soon"
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 62,
@@ -2865,8 +2847,8 @@
           "price": 67.3,
           "priceSince": "2026-12-18T10:45:15.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "soon"
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 421,
@@ -2874,8 +2856,8 @@
           "price": 75.02,
           "priceSince": "2026-12-18T10:44:39.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "soon"
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 374,
@@ -2883,7 +2865,7 @@
           "price": 84.88,
           "priceSince": "2026-12-17T19:02:36.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -2909,7 +2891,7 @@
         "priceSince": "2026-12-17T19:01:35.000000Z",
         "status": "in_transit",
         "avail": false,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "yes"
       },
       "allFuels": [
@@ -2919,7 +2901,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -2928,7 +2910,7 @@
           "price": 72.96,
           "priceSince": "2026-12-17T19:01:35.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -2937,7 +2919,7 @@
           "price": 68.24,
           "priceSince": "2026-12-17T19:01:35.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -2946,7 +2928,7 @@
           "price": 75.46,
           "priceSince": "2026-12-17T19:01:35.000000Z",
           "status": "in_transit",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -2955,7 +2937,7 @@
           "price": 85.58,
           "priceSince": "2026-12-17T19:01:35.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:42",
           "delivery": "yes"
         }
       ],
@@ -2981,7 +2963,7 @@
         "priceSince": "2026-12-18T08:27:28.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -2991,7 +2973,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3000,7 +2982,7 @@
           "price": 67.05,
           "priceSince": "2026-12-17T19:01:54.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -3009,7 +2991,7 @@
           "price": 72.19,
           "priceSince": "2026-12-17T19:01:54.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3018,7 +3000,7 @@
           "price": 74.69,
           "priceSince": "2026-12-18T08:27:28.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3026,8 +3008,8 @@
           "shortTitle": "ДТз",
           "price": 83.56,
           "priceSince": "2026-12-18T11:10:35.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
+          "status": "available",
+          "since": "14:45",
           "delivery": "yes"
         }
       ],
@@ -3053,7 +3035,7 @@
         "priceSince": "2026-12-17T19:02:29.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -3063,7 +3045,7 @@
           "price": 72.33,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3072,7 +3054,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3081,7 +3063,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3090,7 +3072,7 @@
           "price": 74.83,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3099,7 +3081,7 @@
           "price": 84.62,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3135,7 +3117,7 @@
           "price": 73.15,
           "priceSince": "2026-12-17T19:03:59.000000Z",
           "status": "available",
-          "since": "14:11",
+          "since": "14:41",
           "delivery": "no"
         },
         {
@@ -3144,7 +3126,7 @@
           "price": 68.12,
           "priceSince": "2026-12-17T19:03:59.000000Z",
           "status": "available",
-          "since": "14:11",
+          "since": "14:41",
           "delivery": "no"
         },
         {
@@ -3153,7 +3135,7 @@
           "price": 86.61,
           "priceSince": "2026-12-17T19:03:59.000000Z",
           "status": "available",
-          "since": "14:11",
+          "since": "14:41",
           "delivery": "no"
         }
       ],
@@ -3179,7 +3161,7 @@
         "priceSince": "2026-12-17T19:02:57.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:12",
+        "since": "14:45",
         "delivery": "no"
       },
       "allFuels": [
@@ -3189,7 +3171,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -3198,7 +3180,7 @@
           "price": 72.76,
           "priceSince": "2026-12-17T19:02:57.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3207,7 +3189,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:02:57.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3216,7 +3198,7 @@
           "price": 75.26,
           "priceSince": "2026-12-17T19:02:57.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -3225,7 +3207,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:02:57.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -3251,7 +3233,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -3261,7 +3243,7 @@
           "price": 71.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3270,7 +3252,7 @@
           "price": 67.48,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3279,7 +3261,7 @@
           "price": 74.33,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3288,7 +3270,7 @@
           "price": 85.92,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3314,7 +3296,7 @@
         "priceSince": "2026-12-18T02:28:56.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -3324,7 +3306,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3333,7 +3315,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3342,7 +3324,7 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3351,7 +3333,7 @@
           "price": 74.45,
           "priceSince": "2026-12-18T02:28:56.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3360,7 +3342,7 @@
           "price": 84.38,
           "priceSince": "2026-12-17T19:03:51.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3386,7 +3368,7 @@
         "priceSince": "2026-12-17T19:00:26.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -3396,7 +3378,7 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:00:26.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3404,8 +3386,8 @@
           "shortTitle": "92",
           "price": 68.05,
           "priceSince": "2026-12-17T19:00:26.000000Z",
-          "status": "absent",
-          "since": "14:14",
+          "status": "available",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3414,7 +3396,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3423,7 +3405,7 @@
           "price": 74.45,
           "priceSince": "2026-12-17T19:00:26.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3431,8 +3413,8 @@
           "shortTitle": "ДТз",
           "price": 84.38,
           "priceSince": "2026-12-18T10:07:49.000000Z",
-          "status": "absent",
-          "since": "14:14",
+          "status": "available",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3458,7 +3440,7 @@
         "priceSince": "2026-12-17T19:01:19.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:15",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -3468,7 +3450,7 @@
           "price": 72.83,
           "priceSince": "2026-12-17T19:01:19.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3477,7 +3459,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:19.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -3486,7 +3468,7 @@
           "price": 75.33,
           "priceSince": "2026-12-17T19:01:19.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3495,7 +3477,7 @@
           "price": 86.99,
           "priceSince": "2026-12-17T19:01:19.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -3521,7 +3503,7 @@
         "priceSince": "2026-12-17T19:01:20.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -3531,7 +3513,7 @@
           "price": 72.01,
           "priceSince": "2026-12-17T19:01:20.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3540,7 +3522,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:01:20.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3549,7 +3531,7 @@
           "price": 74.51,
           "priceSince": "2026-12-17T19:01:20.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3598,10 +3580,10 @@
         "shortTitle": "G-95",
         "title": "Бензин АИ-95 брендированный",
         "price": 75.02,
-        "priceSince": "2026-12-17T19:03:57.000000Z",
+        "priceSince": "2026-12-18T11:42:23.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -3611,16 +3593,16 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
           "id": 12,
           "shortTitle": "95",
           "price": 72.52,
-          "priceSince": "2026-12-17T19:03:57.000000Z",
+          "priceSince": "2026-12-18T11:43:20.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3629,25 +3611,25 @@
           "price": 67.18,
           "priceSince": "2026-12-17T19:03:57.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
           "id": 421,
           "shortTitle": "G-95",
           "price": 75.02,
-          "priceSince": "2026-12-17T19:03:57.000000Z",
+          "priceSince": "2026-12-18T11:42:23.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 83.94,
-          "priceSince": "2026-12-18T09:14:16.000000Z",
+          "priceSince": "2026-12-18T11:41:10.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -3673,7 +3655,7 @@
         "priceSince": "2026-12-17T19:02:45.000000Z",
         "status": "in_transit",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -3683,7 +3665,7 @@
           "price": 68.17,
           "priceSince": "2026-12-18T10:59:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3692,7 +3674,7 @@
           "price": 72.71,
           "priceSince": "2026-12-18T10:59:40.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3701,7 +3683,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:02:45.000000Z",
           "status": "in_transit",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3710,7 +3692,7 @@
           "price": 84.57,
           "priceSince": "2026-12-18T10:58:37.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3734,9 +3716,9 @@
         "title": "Бензин АИ-95 брендированный",
         "price": 75.08,
         "priceSince": "2026-12-17T19:03:44.000000Z",
-        "status": "available",
-        "avail": true,
-        "since": "14:14",
+        "status": "in_transit",
+        "avail": false,
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -3746,7 +3728,7 @@
           "price": 72.58,
           "priceSince": "2026-12-18T11:01:54.000000Z",
           "status": "in_transit",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -3755,7 +3737,7 @@
           "price": 68.31,
           "priceSince": "2026-12-18T11:01:25.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3763,8 +3745,8 @@
           "shortTitle": "G-95",
           "price": 75.08,
           "priceSince": "2026-12-17T19:03:44.000000Z",
-          "status": "available",
-          "since": "14:14",
+          "status": "in_transit",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -3772,8 +3754,8 @@
           "shortTitle": "ДТз",
           "price": 84.44,
           "priceSince": "2026-12-18T11:00:59.000000Z",
-          "status": "in_transit",
-          "since": "14:15",
+          "status": "available",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -3799,7 +3781,7 @@
         "priceSince": "2026-12-18T08:17:02.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -3809,7 +3791,7 @@
           "price": 72.33,
           "priceSince": "2026-12-18T08:12:31.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3818,7 +3800,7 @@
           "price": 68.17,
           "priceSince": "2026-12-18T08:38:52.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3827,7 +3809,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T07:47:43.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3836,7 +3818,7 @@
           "price": 74.83,
           "priceSince": "2026-12-18T08:17:02.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -3845,7 +3827,7 @@
           "price": 84.88,
           "priceSince": "2026-12-18T08:18:29.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -3871,7 +3853,7 @@
         "priceSince": "2026-12-17T19:03:04.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -3881,7 +3863,7 @@
           "price": 67.82,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3890,7 +3872,7 @@
           "price": 73.56,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -3899,7 +3881,7 @@
           "price": 86.99,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -3925,7 +3907,7 @@
         "priceSince": "2026-12-17T19:00:46.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:45",
         "delivery": "yes"
       },
       "allFuels": [
@@ -3935,7 +3917,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -3944,7 +3926,7 @@
           "price": 72.83,
           "priceSince": "2026-12-17T19:00:46.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -3953,7 +3935,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:00:46.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -3962,7 +3944,7 @@
           "price": 75.33,
           "priceSince": "2026-12-17T19:00:46.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -3971,7 +3953,7 @@
           "price": 84.51,
           "priceSince": "2026-12-17T19:00:46.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         }
       ],
@@ -4023,7 +4005,7 @@
         "priceSince": "2026-12-17T19:01:36.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -4033,7 +4015,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -4042,7 +4024,7 @@
           "price": 72.46,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -4051,7 +4033,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -4060,16 +4042,16 @@
           "price": 74.96,
           "priceSince": "2026-12-17T19:01:36.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.57,
-          "priceSince": "2026-12-18T09:07:24.000000Z",
+          "priceSince": "2026-12-18T11:28:52.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -4095,7 +4077,7 @@
         "priceSince": "2026-12-17T19:01:43.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:15",
+        "since": "14:45",
         "delivery": "no"
       },
       "allFuels": [
@@ -4105,7 +4087,7 @@
           "price": 67.92,
           "priceSince": "2026-12-17T19:01:43.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4114,7 +4096,7 @@
           "price": 73.75,
           "priceSince": "2026-12-17T19:01:43.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -4140,7 +4122,7 @@
         "priceSince": "2026-12-17T19:02:28.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -4150,7 +4132,7 @@
           "price": 72.39,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4159,7 +4141,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4168,7 +4150,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4177,7 +4159,7 @@
           "price": 74.89,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4186,7 +4168,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -4210,10 +4192,10 @@
         "title": "Бензин АИ-95 брендированный",
         "price": 75.02,
         "priceSince": "2026-12-17T19:03:17.000000Z",
-        "status": "in_transit",
-        "avail": false,
-        "since": "14:14",
-        "delivery": "yes"
+        "status": "available",
+        "avail": true,
+        "since": "14:44",
+        "delivery": "no"
       },
       "allFuels": [
         {
@@ -4221,18 +4203,18 @@
           "shortTitle": "95",
           "price": 72.52,
           "priceSince": "2026-12-17T19:03:17.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "status": "available",
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 62,
           "shortTitle": "92",
           "price": 68.24,
           "priceSince": "2026-12-17T19:03:17.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "status": "available",
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 100032,
@@ -4240,7 +4222,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4248,9 +4230,9 @@
           "shortTitle": "G-95",
           "price": 75.02,
           "priceSince": "2026-12-17T19:03:17.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "status": "available",
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 374,
@@ -4258,8 +4240,8 @@
           "price": 83.44,
           "priceSince": "2026-12-18T06:50:26.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "no"
         }
       ],
       "error": null
@@ -4284,8 +4266,8 @@
         "priceSince": "2026-12-17T19:11:27.000000Z",
         "status": "in_transit",
         "avail": false,
-        "since": "14:14",
-        "delivery": "yes"
+        "since": "14:44",
+        "delivery": "soon"
       },
       "allFuels": [
         {
@@ -4294,8 +4276,8 @@
           "price": 72.71,
           "priceSince": "2026-12-17T23:29:58.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 62,
@@ -4303,8 +4285,8 @@
           "price": 68.24,
           "priceSince": "2026-12-17T23:30:48.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 100032,
@@ -4312,7 +4294,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T19:04:04.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4321,8 +4303,8 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:11:27.000000Z",
           "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 423,
@@ -4330,7 +4312,7 @@
           "price": 87.11,
           "priceSince": "2026-12-17T19:04:04.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -4356,7 +4338,7 @@
         "priceSince": "2026-12-17T19:01:43.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -4366,7 +4348,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4375,7 +4357,7 @@
           "price": 72.33,
           "priceSince": "2026-12-17T19:01:43.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -4384,7 +4366,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:43.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4393,7 +4375,7 @@
           "price": 42.23,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4402,7 +4384,7 @@
           "price": 74.83,
           "priceSince": "2026-12-17T19:01:43.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4411,7 +4393,7 @@
           "price": 84.62,
           "priceSince": "2026-12-17T21:34:40.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -4437,7 +4419,7 @@
         "priceSince": "2026-12-17T19:01:45.000000Z",
         "status": "in_transit",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -4447,7 +4429,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4456,7 +4438,7 @@
           "price": 72.19,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4465,7 +4447,7 @@
           "price": 67.55,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4474,7 +4456,7 @@
           "price": 74.69,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -4483,7 +4465,7 @@
           "price": 84.38,
           "priceSince": "2026-12-17T19:01:45.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -4535,7 +4517,7 @@
         "priceSince": "2026-12-17T19:03:25.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -4545,7 +4527,7 @@
           "price": 71.7,
           "priceSince": "2026-12-17T19:03:25.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4554,7 +4536,7 @@
           "price": 67.11,
           "priceSince": "2026-12-17T19:03:25.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4563,7 +4545,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4572,7 +4554,7 @@
           "price": 74.2,
           "priceSince": "2026-12-17T19:03:25.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -4581,7 +4563,7 @@
           "price": 83,
           "priceSince": "2026-12-18T04:26:33.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -4607,7 +4589,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -4616,8 +4598,8 @@
           "shortTitle": "95",
           "price": 72.19,
           "priceSince": "2026-12-18T09:00:13.000000Z",
-          "status": "absent",
-          "since": "14:09",
+          "status": "available",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -4626,7 +4608,7 @@
           "price": 67.92,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:43",
           "delivery": "no"
         },
         {
@@ -4635,7 +4617,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -4644,7 +4626,7 @@
           "price": 74.69,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -4652,8 +4634,8 @@
           "shortTitle": "ДТз",
           "price": 84.19,
           "priceSince": "2026-12-18T09:00:13.000000Z",
-          "status": "absent",
-          "since": "14:09",
+          "status": "available",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -4705,7 +4687,7 @@
         "priceSince": "2026-12-17T19:02:16.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:47",
         "delivery": "no"
       },
       "allFuels": [
@@ -4715,7 +4697,7 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -4724,7 +4706,7 @@
           "price": 68.12,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -4733,7 +4715,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -4742,7 +4724,7 @@
           "price": 74.45,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -4751,7 +4733,7 @@
           "price": 83.99,
           "priceSince": "2026-12-18T05:22:56.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -4777,7 +4759,7 @@
         "priceSince": "2026-12-18T03:46:18.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -4787,7 +4769,7 @@
           "price": 72.71,
           "priceSince": "2026-12-18T04:56:55.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -4796,7 +4778,7 @@
           "price": 68.17,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -4805,7 +4787,7 @@
           "price": 75.21,
           "priceSince": "2026-12-18T03:46:18.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -4814,7 +4796,7 @@
           "price": 84.08,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -4836,12 +4818,12 @@
         "id": 421,
         "shortTitle": "G-95",
         "title": "Бензин АИ-95 брендированный",
-        "price": 75.21,
-        "priceSince": "2026-12-17T19:01:42.000000Z",
-        "status": "absent",
-        "avail": false,
-        "since": "14:14",
-        "delivery": "no"
+        "price": 75.02,
+        "priceSince": "2026-12-18T11:39:57.000000Z",
+        "status": "available",
+        "avail": true,
+        "since": "14:50",
+        "delivery": "yes"
       },
       "allFuels": [
         {
@@ -4849,17 +4831,17 @@
           "shortTitle": "95",
           "price": 72.71,
           "priceSince": "2026-12-17T19:01:42.000000Z",
-          "status": "absent",
-          "since": "14:14",
-          "delivery": "no"
+          "status": "available",
+          "since": "14:50",
+          "delivery": "yes"
         },
         {
           "id": 62,
           "shortTitle": "92",
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:42.000000Z",
-          "status": "absent",
-          "since": "14:14",
+          "status": "available",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -4868,7 +4850,7 @@
           "price": 40.41,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -4877,26 +4859,26 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
           "id": 421,
           "shortTitle": "G-95",
-          "price": 75.21,
-          "priceSince": "2026-12-17T19:01:42.000000Z",
-          "status": "absent",
-          "since": "14:14",
-          "delivery": "no"
+          "price": 75.02,
+          "priceSince": "2026-12-18T11:39:57.000000Z",
+          "status": "available",
+          "since": "14:50",
+          "delivery": "yes"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.08,
           "priceSince": "2026-12-17T19:01:42.000000Z",
-          "status": "absent",
-          "since": "14:14",
-          "delivery": "no"
+          "status": "available",
+          "since": "14:50",
+          "delivery": "yes"
         }
       ],
       "error": null
@@ -4921,7 +4903,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -4931,7 +4913,7 @@
           "price": 71.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -4940,7 +4922,7 @@
           "price": 67.3,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -4949,7 +4931,7 @@
           "price": 74.33,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -4975,7 +4957,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -4985,7 +4967,7 @@
           "price": 67.11,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -4994,7 +4976,7 @@
           "price": 72.81,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -5003,7 +4985,7 @@
           "price": 83.37,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -5029,7 +5011,7 @@
         "priceSince": "2026-12-17T19:02:38.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -5039,7 +5021,7 @@
           "price": 71.83,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5048,7 +5030,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5057,7 +5039,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5066,7 +5048,7 @@
           "price": 74.33,
           "priceSince": "2026-12-17T19:02:38.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -5102,7 +5084,7 @@
           "price": 71.83,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -5111,7 +5093,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -5120,7 +5102,7 @@
           "price": 84.08,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -5146,7 +5128,7 @@
         "priceSince": "2026-12-17T19:01:16.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:13",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -5156,7 +5138,7 @@
           "price": 71.83,
           "priceSince": "2026-12-17T19:01:16.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5165,7 +5147,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:01:16.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5174,7 +5156,7 @@
           "price": 74.33,
           "priceSince": "2026-12-17T19:01:16.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5183,7 +5165,7 @@
           "price": 84.08,
           "priceSince": "2026-12-17T19:01:16.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -5209,7 +5191,7 @@
         "priceSince": "2026-12-17T19:02:24.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -5219,7 +5201,7 @@
           "price": 72.19,
           "priceSince": "2026-12-17T19:02:24.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5228,7 +5210,7 @@
           "price": 67.79,
           "priceSince": "2026-12-17T19:02:24.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5237,7 +5219,7 @@
           "price": 74.69,
           "priceSince": "2026-12-17T19:02:24.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -5263,7 +5245,7 @@
         "priceSince": "2026-12-17T22:29:06.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:13",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -5273,7 +5255,7 @@
           "price": 72.19,
           "priceSince": "2026-12-18T10:10:11.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5282,7 +5264,7 @@
           "price": 67.79,
           "priceSince": "2026-12-17T22:16:34.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5291,7 +5273,7 @@
           "price": 74.69,
           "priceSince": "2026-12-17T22:29:06.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5300,7 +5282,7 @@
           "price": 83.44,
           "priceSince": "2026-12-18T10:11:25.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -5326,7 +5308,7 @@
         "priceSince": "2026-12-17T19:02:27.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -5336,7 +5318,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:02:27.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -5345,7 +5327,7 @@
           "price": 68.05,
           "priceSince": "2026-12-17T19:02:27.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -5354,7 +5336,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -5363,7 +5345,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:02:27.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -5372,7 +5354,7 @@
           "price": 84.62,
           "priceSince": "2026-12-17T19:02:27.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -5398,7 +5380,7 @@
         "priceSince": "2026-12-17T19:02:28.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -5408,7 +5390,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5417,7 +5399,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5426,7 +5408,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5435,7 +5417,7 @@
           "price": 83.88,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -5461,8 +5443,8 @@
         "priceSince": "2026-12-17T19:03:04.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
-        "delivery": "yes"
+        "since": "14:45",
+        "delivery": "soon"
       },
       "allFuels": [
         {
@@ -5471,8 +5453,8 @@
           "price": 73.52,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:08",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 373,
@@ -5480,7 +5462,7 @@
           "price": 40.5,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -5489,8 +5471,8 @@
           "price": 69.37,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:09",
-          "delivery": "yes"
+          "since": "14:45",
+          "delivery": "soon"
         },
         {
           "id": 421,
@@ -5498,8 +5480,8 @@
           "price": 76.02,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:08",
-          "delivery": "yes"
+          "since": "14:45",
+          "delivery": "soon"
         },
         {
           "id": 374,
@@ -5507,8 +5489,8 @@
           "price": 86.03,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:08",
-          "delivery": "yes"
+          "since": "14:45",
+          "delivery": "soon"
         }
       ],
       "error": null
@@ -5533,7 +5515,7 @@
         "priceSince": "2026-12-18T05:43:47.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:13",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -5543,7 +5525,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T20:22:51.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5552,7 +5534,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:01:17.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5561,7 +5543,7 @@
           "price": 74.77,
           "priceSince": "2026-12-18T05:43:47.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5570,7 +5552,7 @@
           "price": 84.08,
           "priceSince": "2026-12-17T19:01:17.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -5596,7 +5578,7 @@
         "priceSince": "2026-12-17T19:02:16.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:45",
         "delivery": "no"
       },
       "allFuels": [
@@ -5606,7 +5588,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5615,7 +5597,7 @@
           "price": 68.87,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -5624,7 +5606,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:02:16.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -5650,7 +5632,7 @@
         "priceSince": "2026-12-17T19:01:05.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -5660,7 +5642,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -5669,7 +5651,7 @@
           "price": 68.87,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -5678,7 +5660,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:01:05.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5686,8 +5668,8 @@
           "shortTitle": "ДТз",
           "price": 85.08,
           "priceSince": "2026-12-17T19:01:05.000000Z",
-          "status": "available",
-          "since": "14:09",
+          "status": "absent",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -5713,7 +5695,7 @@
         "priceSince": "2026-12-17T19:03:02.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -5723,7 +5705,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:03:02.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -5732,7 +5714,7 @@
           "price": 68.87,
           "priceSince": "2026-12-17T19:03:02.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -5741,7 +5723,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:03:02.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -5750,7 +5732,7 @@
           "price": 85.08,
           "priceSince": "2026-12-17T19:03:02.000000Z",
           "status": "absent",
-          "since": "14:09",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -5776,7 +5758,7 @@
         "priceSince": "2026-12-17T19:06:10.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -5786,7 +5768,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:06:10.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -5795,7 +5777,7 @@
           "price": 68.43,
           "priceSince": "2026-12-17T19:06:10.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "yes"
         },
         {
@@ -5804,7 +5786,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:06:10.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -5813,7 +5795,7 @@
           "price": 83.99,
           "priceSince": "2026-12-17T19:06:10.000000Z",
           "status": "in_transit",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         }
       ],
@@ -5839,7 +5821,7 @@
         "priceSince": "2026-12-17T19:02:26.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "yes"
       },
       "allFuels": [
@@ -5849,7 +5831,7 @@
           "price": 72.82,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "yes"
         },
         {
@@ -5858,7 +5840,7 @@
           "price": 68.68,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "yes"
         },
         {
@@ -5867,7 +5849,7 @@
           "price": 39.8,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -5876,7 +5858,7 @@
           "price": 75.32,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "yes"
         },
         {
@@ -5885,7 +5867,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "yes"
         }
       ],
@@ -5911,7 +5893,7 @@
         "priceSince": "2026-12-17T19:01:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -5921,7 +5903,7 @@
           "price": 68.68,
           "priceSince": "2026-12-17T19:01:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5930,7 +5912,7 @@
           "price": 72.82,
           "priceSince": "2026-12-17T19:01:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5939,7 +5921,7 @@
           "price": 75.32,
           "priceSince": "2026-12-17T19:01:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -5948,7 +5930,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:01:13.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -6046,7 +6028,7 @@
         "priceSince": "2026-12-17T19:02:03.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -6056,7 +6038,7 @@
           "price": 72.82,
           "priceSince": "2026-12-17T19:02:03.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6065,7 +6047,7 @@
           "price": 67.99,
           "priceSince": "2026-12-17T19:02:03.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6074,7 +6056,7 @@
           "price": 75.32,
           "priceSince": "2026-12-17T19:02:03.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6083,7 +6065,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:02:03.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -6109,7 +6091,7 @@
         "priceSince": "2026-12-17T19:00:45.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -6119,7 +6101,7 @@
           "price": 72.82,
           "priceSince": "2026-12-17T19:00:45.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6128,7 +6110,7 @@
           "price": 68.68,
           "priceSince": "2026-12-17T19:00:45.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6137,7 +6119,7 @@
           "price": 75.32,
           "priceSince": "2026-12-17T19:00:45.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6146,7 +6128,7 @@
           "price": 84.57,
           "priceSince": "2026-12-17T19:00:45.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -6172,7 +6154,7 @@
         "priceSince": "2026-12-17T19:00:37.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -6182,7 +6164,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:00:37.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -6191,7 +6173,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:00:37.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -6200,7 +6182,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:00:37.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -6209,7 +6191,7 @@
           "price": 83.88,
           "priceSince": "2026-12-17T19:00:37.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:42",
           "delivery": "yes"
         }
       ],
@@ -6235,7 +6217,7 @@
         "priceSince": "2026-12-17T19:03:56.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -6245,7 +6227,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:03:56.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6254,7 +6236,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:03:56.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6263,7 +6245,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:03:56.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6272,7 +6254,7 @@
           "price": 83.88,
           "priceSince": "2026-12-17T19:03:56.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -6298,7 +6280,7 @@
         "priceSince": "2026-12-17T19:00:43.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -6308,7 +6290,7 @@
           "price": 71.58,
           "priceSince": "2026-12-17T19:00:43.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -6317,7 +6299,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:00:43.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -6326,7 +6308,7 @@
           "price": 74.08,
           "priceSince": "2026-12-17T19:00:43.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -6335,7 +6317,7 @@
           "price": 84.32,
           "priceSince": "2026-12-17T19:00:43.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -6371,8 +6353,8 @@
           "price": 68.24,
           "priceSince": "2026-12-17T19:00:25.000000Z",
           "status": "available",
-          "since": "14:09",
-          "delivery": "yes"
+          "since": "14:48",
+          "delivery": "soon"
         },
         {
           "id": 12,
@@ -6380,8 +6362,8 @@
           "price": 73.15,
           "priceSince": "2026-12-17T19:00:25.000000Z",
           "status": "available",
-          "since": "14:09",
-          "delivery": "yes"
+          "since": "14:48",
+          "delivery": "soon"
         },
         {
           "id": 374,
@@ -6389,7 +6371,7 @@
           "price": 84.44,
           "priceSince": "2026-12-18T06:54:48.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -6415,7 +6397,7 @@
         "priceSince": "2026-12-17T19:02:42.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "yes"
       },
       "allFuels": [
@@ -6425,7 +6407,7 @@
           "price": 72.08,
           "priceSince": "2026-12-17T19:02:42.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:43",
           "delivery": "yes"
         },
         {
@@ -6434,7 +6416,7 @@
           "price": 67.3,
           "priceSince": "2026-12-17T19:02:42.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -6443,7 +6425,7 @@
           "price": 74.58,
           "priceSince": "2026-12-17T19:02:42.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -6452,7 +6434,7 @@
           "price": 83.94,
           "priceSince": "2026-12-17T19:02:42.000000Z",
           "status": "in_transit",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "yes"
         }
       ],
@@ -6478,7 +6460,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -6488,7 +6470,7 @@
           "price": 71.39,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6497,7 +6479,7 @@
           "price": 66.55,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6506,7 +6488,7 @@
           "price": 73.89,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6515,7 +6497,7 @@
           "price": 83.37,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -6551,7 +6533,7 @@
           "price": 69.18,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:43",
           "delivery": "no"
         },
         {
@@ -6560,7 +6542,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -6569,7 +6551,7 @@
           "price": 84.32,
           "priceSince": "2026-12-17T19:01:37.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -6595,7 +6577,7 @@
         "priceSince": "2026-12-17T19:01:55.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -6605,7 +6587,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:01:55.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6614,7 +6596,7 @@
           "price": 67.69,
           "priceSince": "2026-12-17T19:01:55.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6623,7 +6605,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:01:55.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -6632,7 +6614,7 @@
           "price": 83.44,
           "priceSince": "2026-12-17T19:01:55.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -6684,7 +6666,7 @@
         "priceSince": "2026-12-17T19:00:44.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:13",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -6694,7 +6676,7 @@
           "price": 72.08,
           "priceSince": "2026-12-17T19:00:44.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -6703,7 +6685,7 @@
           "price": 67.82,
           "priceSince": "2026-12-17T19:00:44.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -6712,7 +6694,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6721,7 +6703,7 @@
           "price": 74.58,
           "priceSince": "2026-12-17T19:00:44.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -6730,7 +6712,7 @@
           "price": 83.18,
           "priceSince": "2026-12-17T19:00:44.000000Z",
           "status": "in_transit",
-          "since": "14:13",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -6756,7 +6738,7 @@
         "priceSince": "2026-12-18T05:50:31.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "yes"
       },
       "allFuels": [
@@ -6766,7 +6748,7 @@
           "price": 72.27,
           "priceSince": "2026-12-18T05:51:27.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -6775,7 +6757,7 @@
           "price": 67.69,
           "priceSince": "2026-12-17T19:01:40.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -6784,7 +6766,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -6793,7 +6775,7 @@
           "price": 74.77,
           "priceSince": "2026-12-18T05:50:31.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -6802,7 +6784,7 @@
           "price": 83.56,
           "priceSince": "2026-12-18T05:51:27.000000Z",
           "status": "in_transit",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         }
       ],
@@ -6828,7 +6810,7 @@
         "priceSince": "2026-12-17T19:01:34.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -6838,7 +6820,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:01:34.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -6847,7 +6829,7 @@
           "price": 67.82,
           "priceSince": "2026-12-17T19:01:34.000000Z",
           "status": "available",
-          "since": "14:10",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -6856,7 +6838,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:01:34.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -6880,10 +6862,10 @@
         "title": "Бензин АИ-95 брендированный",
         "price": 74.77,
         "priceSince": "2026-12-17T19:04:58.000000Z",
-        "status": "available",
-        "avail": true,
-        "since": "14:10",
-        "delivery": "soon"
+        "status": "absent",
+        "avail": false,
+        "since": "14:44",
+        "delivery": "no"
       },
       "allFuels": [
         {
@@ -6891,9 +6873,9 @@
           "shortTitle": "92",
           "price": 67.69,
           "priceSince": "2026-12-17T19:04:58.000000Z",
-          "status": "available",
-          "since": "14:10",
-          "delivery": "soon"
+          "status": "absent",
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 373,
@@ -6901,7 +6883,7 @@
           "price": 40.51,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -6909,27 +6891,27 @@
           "shortTitle": "95",
           "price": 72.27,
           "priceSince": "2026-12-17T19:04:58.000000Z",
-          "status": "available",
-          "since": "14:10",
-          "delivery": "soon"
+          "status": "absent",
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 421,
           "shortTitle": "G-95",
           "price": 74.77,
           "priceSince": "2026-12-17T19:04:58.000000Z",
-          "status": "available",
-          "since": "14:10",
-          "delivery": "soon"
+          "status": "absent",
+          "since": "14:44",
+          "delivery": "no"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 83.69,
           "priceSince": "2026-12-17T19:04:58.000000Z",
-          "status": "in_transit",
-          "since": "14:10",
-          "delivery": "soon"
+          "status": "absent",
+          "since": "14:44",
+          "delivery": "no"
         }
       ],
       "error": null
@@ -6954,7 +6936,7 @@
         "priceSince": "2026-12-17T19:03:04.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -6964,7 +6946,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -6973,7 +6955,7 @@
           "price": 67.82,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -6982,7 +6964,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -6991,7 +6973,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -7000,7 +6982,7 @@
           "price": 83.44,
           "priceSince": "2026-12-17T19:03:04.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -7026,7 +7008,7 @@
         "priceSince": "2026-12-17T19:02:28.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:09",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -7036,7 +7018,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -7045,7 +7027,7 @@
           "price": 67.69,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -7054,7 +7036,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7063,7 +7045,7 @@
           "price": 83.56,
           "priceSince": "2026-12-17T19:02:28.000000Z",
           "status": "available",
-          "since": "14:09",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -7115,7 +7097,7 @@
         "priceSince": "2026-12-17T19:01:24.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -7125,7 +7107,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:01:24.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7134,7 +7116,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:01:24.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -7143,7 +7125,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7152,7 +7134,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:01:24.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7161,7 +7143,7 @@
           "price": 83.88,
           "priceSince": "2026-12-17T19:01:24.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -7187,7 +7169,7 @@
         "priceSince": "2026-12-17T19:00:25.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -7197,7 +7179,7 @@
           "price": 72.58,
           "priceSince": "2026-12-17T19:00:25.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -7206,7 +7188,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:00:25.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -7215,7 +7197,7 @@
           "price": 83.88,
           "priceSince": "2026-12-17T19:00:25.000000Z",
           "status": "in_transit",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "yes"
         },
         {
@@ -7224,7 +7206,7 @@
           "price": 75.08,
           "priceSince": "2026-12-17T19:00:25.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -7260,7 +7242,7 @@
           "price": 72.08,
           "priceSince": "2026-12-17T19:00:53.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -7269,7 +7251,7 @@
           "price": 67.48,
           "priceSince": "2026-12-17T19:00:53.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -7278,7 +7260,7 @@
           "price": 83.56,
           "priceSince": "2026-12-17T19:00:53.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -7304,7 +7286,7 @@
         "priceSince": "2026-12-17T19:04:17.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -7314,7 +7296,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:04:17.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7323,7 +7305,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:04:17.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7332,7 +7314,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7341,16 +7323,16 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:04:17.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.08,
-          "priceSince": "2026-12-18T10:03:57.000000Z",
+          "priceSince": "2026-12-18T11:39:50.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -7376,7 +7358,7 @@
         "priceSince": "2026-12-17T19:03:28.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -7386,7 +7368,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:03:28.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7395,7 +7377,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:03:28.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7404,7 +7386,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:03:28.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7413,7 +7395,7 @@
           "price": 84.08,
           "priceSince": "2026-12-17T19:03:28.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -7449,7 +7431,7 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7458,7 +7440,7 @@
           "price": 67.43,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7467,7 +7449,7 @@
           "price": 84.08,
           "priceSince": "2026-12-17T19:01:52.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -7493,7 +7475,7 @@
         "priceSince": "2026-12-18T03:03:19.000000Z",
         "status": "in_transit",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -7503,7 +7485,7 @@
           "price": 101.9,
           "priceSince": "2026-12-17T04:10:47.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7512,8 +7494,8 @@
           "price": 72.63,
           "priceSince": "2026-12-18T03:03:37.000000Z",
           "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 62,
@@ -7521,8 +7503,8 @@
           "price": 67.92,
           "priceSince": "2026-12-18T11:12:21.000000Z",
           "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         },
         {
           "id": 421,
@@ -7530,7 +7512,7 @@
           "price": 75.13,
           "priceSince": "2026-12-18T03:03:19.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -7539,8 +7521,8 @@
           "price": 83.99,
           "priceSince": "2026-12-18T08:29:46.000000Z",
           "status": "in_transit",
-          "since": "14:14",
-          "delivery": "yes"
+          "since": "14:44",
+          "delivery": "soon"
         }
       ],
       "error": null
@@ -7565,7 +7547,7 @@
         "priceSince": "2026-12-17T19:02:12.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -7575,7 +7557,7 @@
           "price": 72.96,
           "priceSince": "2026-12-17T19:02:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -7584,7 +7566,7 @@
           "price": 68.31,
           "priceSince": "2026-12-17T19:02:12.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -7593,7 +7575,7 @@
           "price": 75.46,
           "priceSince": "2026-12-17T19:02:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -7602,7 +7584,7 @@
           "price": 84.19,
           "priceSince": "2026-12-18T10:01:10.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -7628,7 +7610,7 @@
         "priceSince": "2026-12-17T19:02:54.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:08",
+        "since": "14:47",
         "delivery": "no"
       },
       "allFuels": [
@@ -7638,7 +7620,7 @@
           "price": 71.52,
           "priceSince": "2026-12-17T19:02:54.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -7647,7 +7629,7 @@
           "price": 67.87,
           "priceSince": "2026-12-17T19:02:54.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -7656,7 +7638,7 @@
           "price": 74.02,
           "priceSince": "2026-12-17T19:02:54.000000Z",
           "status": "available",
-          "since": "14:08",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -7665,7 +7647,7 @@
           "price": 83.88,
           "priceSince": "2026-12-17T23:54:18.000000Z",
           "status": "absent",
-          "since": "14:08",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -7691,7 +7673,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -7701,7 +7683,7 @@
           "price": 72.33,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7710,7 +7692,7 @@
           "price": 66.55,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7719,7 +7701,7 @@
           "price": 74.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7728,7 +7710,7 @@
           "price": 84.32,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -7764,7 +7746,7 @@
           "price": 72.19,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7773,7 +7755,7 @@
           "price": 66.43,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7782,7 +7764,7 @@
           "price": 84.19,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -7808,7 +7790,7 @@
         "priceSince": "2026-12-17T19:01:56.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:42",
         "delivery": "no"
       },
       "allFuels": [
@@ -7818,7 +7800,7 @@
           "price": 72.19,
           "priceSince": "2026-12-17T19:01:56.000000Z",
           "status": "available",
-          "since": "14:13",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7827,7 +7809,7 @@
           "price": 67.69,
           "priceSince": "2026-12-17T19:01:56.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7836,7 +7818,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7845,7 +7827,7 @@
           "price": 74.69,
           "priceSince": "2026-12-17T19:01:56.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7854,7 +7836,7 @@
           "price": 83.44,
           "priceSince": "2026-12-18T06:48:17.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         }
       ],
@@ -7880,7 +7862,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -7890,7 +7872,7 @@
           "price": 72.82,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7899,7 +7881,7 @@
           "price": 68.05,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7908,7 +7890,7 @@
           "price": 75.32,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -7917,7 +7899,7 @@
           "price": 84.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -7943,7 +7925,7 @@
         "priceSince": "2026-12-17T19:00:47.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:45",
         "delivery": "no"
       },
       "allFuels": [
@@ -7953,7 +7935,7 @@
           "price": 73.52,
           "priceSince": "2026-12-17T19:00:47.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7962,7 +7944,7 @@
           "price": 68.24,
           "priceSince": "2026-12-17T19:00:47.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:42",
           "delivery": "no"
         },
         {
@@ -7971,7 +7953,7 @@
           "price": 76.02,
           "priceSince": "2026-12-17T19:00:47.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "no"
         },
         {
@@ -7980,7 +7962,7 @@
           "price": 85.45,
           "priceSince": "2026-12-17T19:00:47.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:42",
           "delivery": "no"
         }
       ],
@@ -8006,8 +7988,8 @@
         "priceSince": "2026-12-17T19:01:41.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
-        "delivery": "no"
+        "since": "14:42",
+        "delivery": "yes"
       },
       "allFuels": [
         {
@@ -8016,17 +7998,17 @@
           "price": 71.95,
           "priceSince": "2026-12-17T19:01:41.000000Z",
           "status": "available",
-          "since": "14:12",
-          "delivery": "no"
+          "since": "14:42",
+          "delivery": "yes"
         },
         {
           "id": 62,
           "shortTitle": "92",
           "price": 67.87,
           "priceSince": "2026-12-17T19:01:41.000000Z",
-          "status": "absent",
-          "since": "14:12",
-          "delivery": "no"
+          "status": "in_transit",
+          "since": "14:42",
+          "delivery": "yes"
         },
         {
           "id": 421,
@@ -8034,17 +8016,17 @@
           "price": 74.45,
           "priceSince": "2026-12-17T19:01:41.000000Z",
           "status": "available",
-          "since": "14:15",
-          "delivery": "no"
+          "since": "14:42",
+          "delivery": "yes"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 83.99,
           "priceSince": "2026-12-17T19:01:41.000000Z",
-          "status": "absent",
-          "since": "14:15",
-          "delivery": "no"
+          "status": "in_transit",
+          "since": "14:45",
+          "delivery": "yes"
         }
       ],
       "error": null
@@ -8079,7 +8061,7 @@
           "price": 71.07,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8088,7 +8070,7 @@
           "price": 67.18,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8097,7 +8079,7 @@
           "price": 83.05,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -8123,7 +8105,7 @@
         "priceSince": "2026-12-17T19:00:54.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -8133,8 +8115,8 @@
           "price": 72.76,
           "priceSince": "2026-12-17T19:00:54.000000Z",
           "status": "available",
-          "since": "14:12",
-          "delivery": "yes"
+          "since": "14:48",
+          "delivery": "no"
         },
         {
           "id": 62,
@@ -8142,8 +8124,8 @@
           "price": 67.92,
           "priceSince": "2026-12-17T19:00:54.000000Z",
           "status": "available",
-          "since": "14:12",
-          "delivery": "yes"
+          "since": "14:48",
+          "delivery": "no"
         },
         {
           "id": 421,
@@ -8151,7 +8133,7 @@
           "price": 75.26,
           "priceSince": "2026-12-17T19:00:54.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -8160,8 +8142,8 @@
           "price": 84.19,
           "priceSince": "2026-12-17T19:00:54.000000Z",
           "status": "available",
-          "since": "14:12",
-          "delivery": "yes"
+          "since": "14:48",
+          "delivery": "no"
         }
       ],
       "error": null
@@ -8186,7 +8168,7 @@
         "priceSince": "2026-12-17T19:01:26.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:43",
         "delivery": "yes"
       },
       "allFuels": [
@@ -8196,7 +8178,7 @@
           "price": 73.58,
           "priceSince": "2026-12-17T19:01:26.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -8205,7 +8187,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:26.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -8214,7 +8196,7 @@
           "price": 76.08,
           "priceSince": "2026-12-17T19:01:26.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:43",
           "delivery": "yes"
         },
         {
@@ -8223,7 +8205,7 @@
           "price": 84.62,
           "priceSince": "2026-12-17T19:01:26.000000Z",
           "status": "in_transit",
-          "since": "14:15",
+          "since": "14:45",
           "delivery": "yes"
         }
       ],
@@ -8249,7 +8231,7 @@
         "priceSince": "2026-12-17T19:02:29.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:15",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -8258,8 +8240,8 @@
           "shortTitle": "95",
           "price": 72.71,
           "priceSince": "2026-12-17T19:02:29.000000Z",
-          "status": "in_transit",
-          "since": "14:15",
+          "status": "available",
+          "since": "14:48",
           "delivery": "yes"
         },
         {
@@ -8267,8 +8249,8 @@
           "shortTitle": "92",
           "price": 68.87,
           "priceSince": "2026-12-17T19:02:29.000000Z",
-          "status": "in_transit",
-          "since": "14:15",
+          "status": "available",
+          "since": "14:48",
           "delivery": "yes"
         },
         {
@@ -8277,7 +8259,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:02:29.000000Z",
           "status": "absent",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         }
       ],
@@ -8303,7 +8285,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:47",
         "delivery": "no"
       },
       "allFuels": [
@@ -8313,7 +8295,7 @@
           "price": 71.76,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8322,7 +8304,7 @@
           "price": 67.92,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8331,7 +8313,7 @@
           "price": 74.26,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -8340,7 +8322,7 @@
           "price": 84.44,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -8366,7 +8348,7 @@
         "priceSince": "2026-12-17T19:03:12.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "yes"
       },
       "allFuels": [
@@ -8376,7 +8358,7 @@
           "price": 72.71,
           "priceSince": "2026-12-18T04:26:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8385,7 +8367,7 @@
           "price": 68.87,
           "priceSince": "2026-12-17T19:03:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -8394,7 +8376,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8403,7 +8385,7 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:03:12.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "yes"
         },
         {
@@ -8412,7 +8394,7 @@
           "price": 85.08,
           "priceSince": "2026-12-18T10:55:49.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "yes"
         }
       ],
@@ -8438,7 +8420,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -8448,7 +8430,7 @@
           "price": 71.76,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8457,7 +8439,7 @@
           "price": 67.92,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8466,7 +8448,7 @@
           "price": 74.26,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -8492,7 +8474,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -8502,7 +8484,7 @@
           "price": 71.76,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8511,7 +8493,7 @@
           "price": 67.92,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8520,7 +8502,7 @@
           "price": 74.26,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -8546,7 +8528,7 @@
         "priceSince": "2026-12-17T19:01:42.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "yes"
       },
       "allFuels": [
@@ -8556,7 +8538,7 @@
           "price": 73.4,
           "priceSince": "2026-12-17T19:01:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -8565,7 +8547,7 @@
           "price": 68.62,
           "priceSince": "2026-12-17T19:01:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8574,7 +8556,7 @@
           "price": 42.23,
           "priceSince": "2026-12-18T02:33:44.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8583,7 +8565,7 @@
           "price": 75.9,
           "priceSince": "2026-12-17T19:01:42.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "yes"
         },
         {
@@ -8591,8 +8573,8 @@
           "shortTitle": "ДТз",
           "price": 84.57,
           "priceSince": "2026-12-17T19:01:42.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
+          "status": "available",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -8618,7 +8600,7 @@
         "priceSince": "2026-12-17T19:01:51.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -8628,7 +8610,7 @@
           "price": 71.88,
           "priceSince": "2026-12-17T19:01:51.000000Z",
           "status": "in_transit",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "yes"
         },
         {
@@ -8637,7 +8619,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:51.000000Z",
           "status": "in_transit",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "yes"
         },
         {
@@ -8646,7 +8628,7 @@
           "price": 99.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -8655,7 +8637,7 @@
           "price": 74.38,
           "priceSince": "2026-12-17T19:01:51.000000Z",
           "status": "absent",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -8664,7 +8646,7 @@
           "price": 83.12,
           "priceSince": "2026-12-17T19:01:51.000000Z",
           "status": "in_transit",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "yes"
         }
       ],
@@ -8690,7 +8672,7 @@
         "priceSince": "2026-12-17T19:02:26.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -8700,8 +8682,8 @@
           "price": 72.27,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:15",
-          "delivery": "soon"
+          "since": "14:49",
+          "delivery": "no"
         },
         {
           "id": 62,
@@ -8709,7 +8691,7 @@
           "price": 67.48,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -8718,7 +8700,7 @@
           "price": 74.77,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -8727,8 +8709,8 @@
           "price": 84.25,
           "priceSince": "2026-12-17T19:02:26.000000Z",
           "status": "available",
-          "since": "14:14",
-          "delivery": "soon"
+          "since": "14:49",
+          "delivery": "no"
         }
       ],
       "error": null
@@ -8753,7 +8735,7 @@
         "priceSince": "2026-12-17T19:00:57.000000Z",
         "status": "absent",
         "avail": false,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -8763,7 +8745,7 @@
           "price": 71.39,
           "priceSince": "2026-12-17T19:00:57.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8772,7 +8754,7 @@
           "price": 67.18,
           "priceSince": "2026-12-17T19:00:57.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8781,7 +8763,7 @@
           "price": 73.89,
           "priceSince": "2026-12-17T19:00:57.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         }
       ],
@@ -8807,7 +8789,7 @@
         "priceSince": "2026-12-17T19:04:10.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:44",
         "delivery": "no"
       },
       "allFuels": [
@@ -8817,7 +8799,7 @@
           "price": 72.33,
           "priceSince": "2026-12-17T19:04:10.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8826,7 +8808,7 @@
           "price": 68.12,
           "priceSince": "2026-12-17T19:04:10.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8835,7 +8817,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
@@ -8844,16 +8826,16 @@
           "price": 74.83,
           "priceSince": "2026-12-17T19:04:10.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:44",
           "delivery": "no"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.08,
-          "priceSince": "2026-12-18T05:30:56.000000Z",
-          "status": "in_transit",
-          "since": "14:14",
+          "priceSince": "2026-12-18T11:35:22.000000Z",
+          "status": "available",
+          "since": "14:44",
           "delivery": "yes"
         }
       ],
@@ -8879,7 +8861,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:15",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -8889,7 +8871,7 @@
           "price": 72.33,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8898,7 +8880,7 @@
           "price": 68.12,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8907,7 +8889,7 @@
           "price": 74.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8916,7 +8898,7 @@
           "price": 84.08,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -8942,7 +8924,7 @@
         "priceSince": "2026-12-17T19:02:43.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "yes"
       },
       "allFuels": [
@@ -8952,7 +8934,7 @@
           "price": 72.33,
           "priceSince": "2026-12-17T19:02:43.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -8961,7 +8943,7 @@
           "price": 68.12,
           "priceSince": "2026-12-17T19:02:43.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:50",
           "delivery": "yes"
         },
         {
@@ -8970,7 +8952,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:47",
           "delivery": "no"
         },
         {
@@ -8979,16 +8961,16 @@
           "price": 74.83,
           "priceSince": "2026-12-17T19:02:43.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "yes"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.08,
-          "priceSince": "2026-12-18T11:13:05.000000Z",
+          "priceSince": "2026-12-18T11:23:03.000000Z",
           "status": "in_transit",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "yes"
         }
       ],
@@ -9014,7 +8996,7 @@
         "priceSince": "2026-12-17T19:01:07.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:12",
+        "since": "14:48",
         "delivery": "no"
       },
       "allFuels": [
@@ -9024,7 +9006,7 @@
           "price": 72.71,
           "priceSince": "2026-12-17T19:01:07.000000Z",
           "status": "in_transit",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "yes"
         },
         {
@@ -9033,7 +9015,7 @@
           "price": 68.17,
           "priceSince": "2026-12-17T19:01:07.000000Z",
           "status": "available",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -9042,16 +9024,16 @@
           "price": 75.21,
           "priceSince": "2026-12-17T19:01:07.000000Z",
           "status": "available",
-          "since": "14:12",
+          "since": "14:48",
           "delivery": "no"
         },
         {
           "id": 374,
           "shortTitle": "ДТз",
           "price": 84.08,
-          "priceSince": "2026-12-18T06:15:41.000000Z",
+          "priceSince": "2026-12-18T11:48:30.000000Z",
           "status": "in_transit",
-          "since": "14:15",
+          "since": "14:48",
           "delivery": "yes"
         }
       ],
@@ -9077,7 +9059,7 @@
         "priceSince": "2026-12-18T09:00:13.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -9087,7 +9069,7 @@
           "price": 71.83,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -9096,7 +9078,7 @@
           "price": 67.3,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -9105,7 +9087,7 @@
           "price": 74.33,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -9114,7 +9096,7 @@
           "price": 83.37,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "absent",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
@@ -9140,7 +9122,7 @@
         "priceSince": "2026-12-17T19:03:52.000000Z",
         "status": "available",
         "avail": true,
-        "since": "14:14",
+        "since": "14:50",
         "delivery": "no"
       },
       "allFuels": [
@@ -9150,7 +9132,7 @@
           "price": 71.76,
           "priceSince": "2026-12-17T19:03:52.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -9159,7 +9141,7 @@
           "price": 66.92,
           "priceSince": "2026-12-17T19:03:52.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -9168,7 +9150,7 @@
           "price": 101.9,
           "priceSince": "2026-12-18T09:00:13.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:48",
           "delivery": "no"
         },
         {
@@ -9177,7 +9159,7 @@
           "price": 74.26,
           "priceSince": "2026-12-17T19:03:52.000000Z",
           "status": "available",
-          "since": "14:14",
+          "since": "14:50",
           "delivery": "no"
         },
         {
@@ -9185,8 +9167,8 @@
           "shortTitle": "ДТз",
           "price": 83.05,
           "priceSince": "2026-12-18T09:45:43.000000Z",
-          "status": "available",
-          "since": "14:14",
+          "status": "absent",
+          "since": "14:50",
           "delivery": "no"
         }
       ],
